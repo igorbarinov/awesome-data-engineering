@@ -109,6 +109,7 @@
   - [ReductStore](https://github.com/reductstore/reductstore) - High-performance blob and time-series storage, with edge deployment, selective replication, and efficient querying of multimodal data.
   - [Manticore Search](https://github.com/manticoresoftware/manticoresearch) - An open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL.
   - [Pixeltable](https://github.com/pixeltable/pixeltable) - Declarative multimodal AI data engine providing versioned tables, computed columns, incremental transformation, and vector search.
+  - [Infino](https://github.com/infino-ai/infino) - Embedded BM25, vector and SQL search library where the index lives inside a Parquet file, on local disk or object storage.
 
 ## Data Comparison
 
