@@ -424,6 +424,7 @@
 - [/r/dataengineering](https://www.reddit.com/r/dataengineering/) - News, tips, and background on Data Engineering.
 - [/r/etl](https://www.reddit.com/r/ETL/) - Subreddit focused on ETL.
 - [AI Dev Jobs](https://aidevboard.com) - Job board focused on AI, ML, and data engineering roles with 7,400+ listings, salary data, and a free REST API.
+- [DataHub 数据社区](https://datahub.ac.cn/data-navigation/) - Beijing-based data & AI practitioner community (founded 2018) with a curated directory of data platforms, open datasets and data tools across 12 categories. Not affiliated with the US company DataHub (Acryl Data).
 
 ### Conferences
 
