@@ -213,6 +213,7 @@
 - [PFC-JSONL](https://github.com/ImpossibleForge/pfc-jsonl) - Specialized JSONL log compressor with block-level timestamp indexing and DuckDB integration. Achieves ~9% compression ratio (better than gzip) with time-range random access queries.
 - [ParquetKit](https://parquetkit.com) - Browser-based viewer, SQL workbench and converter for Parquet files powered by DuckDB-WASM. Fully client-side, no upload.
 - [Parqeye](https://github.com/kaushiksrini/parqeye) - An open source tool that lets you peek inside your Parquet files. Inspect their contents, schema, and metadata — right from your terminal.
+- [ParquetView](https://www.parquetview.com/) - Browser-based viewer, SQL workbench and converter for Parquet, CSV and JSON files on DuckDB-Wasm. Files are read locally and not uploaded.
 
 ## Stream Processing
 
