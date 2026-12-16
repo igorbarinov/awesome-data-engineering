@@ -396,6 +396,7 @@
 ## Schema
 
 - [SchemaCrawler](https://www.schemacrawler.com/) - Open-source and free relational database schema discovery and comprehension tool. Documents and diagrams relational database schemas from your Java programs, build tools and the command line. Find database design issues with lint, and write scripts against the database. Includes an MCP Server for use by AI agents.
+- [GLiNER Neuro-Symbolic Extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - Apache-2.0 INT8 ONNX joint entity and relation extractor that converts unstructured text into W3C Schema.org JSON-LD 1.1 graphs with character offsets in Python and Java 17+.
 
 
 ## Testing
