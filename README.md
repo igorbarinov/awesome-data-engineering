@@ -180,6 +180,7 @@
 - [OLake](https://github.com/datazip-inc/olake) - Open-source replication of Postgres, MySQL, MongoDB, Oracle, SQL Server, DB2, Kafka and S3 into Apache Iceberg, with CDC and table maintenance. Written in Go.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) - Open-source web data API that scrapes, crawls, maps, and searches the web and returns Markdown or structured JSON for data pipelines and LLM ingestion.
 - [mq-bridge](https://github.com/marcomq/mq-bridge) - Embeddable Rust engine and CLI that moves data between Kafka, NATS, RabbitMQ, MQTT, SQL databases, Postgres/MongoDB CDC and Parquet on S3/GCS/Azure, with bindings for Python and Node.js.
+- [JiraPipe](https://github.com/theoaklabs/jirapipe) - Single-container, zero-egress runner that syncs Jira & JSM Cloud (issues, reconstructed initial field history, typed custom fields, sprints, worklogs, and JSM SLAs) to Postgres, S3/R2 Parquet, BigQuery, or Snowflake.
 
 ## File System
 
