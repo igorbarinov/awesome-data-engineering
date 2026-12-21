@@ -417,6 +417,7 @@
 - [dbmask](https://github.com/sealandseacat/dbmask) - Open-source tool that scans SQL databases for sensitive columns, masks them with deterministic fakes, and validates the masked copy row by row against the original.
 - [AutoLineage](https://github.com/kishanraj41/autolineage) - Python library that records operation-level lineage across pandas, scikit-learn and PySpark from a single import, then compares a run against a saved baseline to flag row-count and metric anomalies and name the operation responsible.
 - [Data Contract CLI](https://cli.datacontract.com) - Tests data in Snowflake, Databricks, BigQuery, Kafka and other sources against data contracts in the Open Data Contract Standard (ODCS), and converts contracts to and from SQL DDL, dbt, Avro and JSON Schema.
+- [CAT by justcat.it](https://justcat.it) - Data quality toolkit for data teams: shared tests for databases, BI models and files, run from a desktop app, the command line or a pipeline, and written by people or coding agents.
 
 ## Community
 
