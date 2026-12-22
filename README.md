@@ -396,6 +396,7 @@
 ## Schema
 
 - [SchemaCrawler](https://www.schemacrawler.com/) - Open-source and free relational database schema discovery and comprehension tool. Documents and diagrams relational database schemas from your Java programs, build tools and the command line. Find database design issues with lint, and write scripts against the database. Includes an MCP Server for use by AI agents.
+- [DbSchema](https://dbschema.com/) - Desktop database design tool that reverse-engineers databases into ER diagrams. Proprietary, with a free Community edition; paid editions add schema comparison and migration SQL.
 
 
 ## Testing
