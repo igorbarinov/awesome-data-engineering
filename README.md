@@ -324,6 +324,7 @@
 - [Mage](https://www.mage.ai) - Open-source data pipeline tool for transforming and integrating data.
 - [SQLMesh](https://sqlmesh.readthedocs.io) - An open-source data transformation framework for managing, testing, and deploying SQL and Python-based data pipelines with version control, environment isolation, and automatic dependency resolution.
 - [Ciaren](https://github.com/ciaren-labs/Ciaren) - A local-first visual ETL and ML workflow builder with per-step previews, cron scheduling, and export to pandas or Polars code.
+- [sap-calcview-to-dbt](https://github.com/jinya-tonai/sap-calcview-to-dbt) - Open-source Claude Code skill that converts SAP HANA graphical calculation views (.hdbcalculationview XML) into an inventory, Snowflake SQL, and a dbt project for SAP BW/HANA to Snowflake migration.
 
 ## Data Lake Management
 
