@@ -60,6 +60,7 @@
   - [HBase](https://hbase.apache.org/) - The Hadoop database, a distributed, scalable, big data store.
   - [AWS Redshift](https://aws.amazon.com/redshift/) - A fast, fully managed, petabyte-scale data warehouse that makes it simple and cost-effective to analyze all your data using your existing business intelligence tools.
   - [FiloDB](https://github.com/filodb/FiloDB) - Distributed. Columnar. Versioned. Streaming. SQL.
+  -  [LynxDB](https://github.com/lynxbase/lynxdb) - S3-native search and columnar analytics database for logs and unstructured data, with PPL, SQL and LogSQL query frontends.
   - [Vertica](https://www.vertica.com) - Distributed, MPP columnar database with extensive analytics SQL.
   - [ClickHouse](https://clickhouse.tech) - Distributed columnar DBMS for OLAP. SQL.
 - Document
