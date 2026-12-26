@@ -44,6 +44,7 @@
   - [Rivestack](https://rivestack.io/) - Managed PostgreSQL with pgvector for AI workloads. HNSW indexing, sub-4ms latency, and built-in SQL editor with automatic embedding generation.
   - [Amazon RDS](https://aws.amazon.com/rds/) - Makes it easy to set up, operate, and scale a relational database in the cloud.
   - [Crate.IO](https://crate.io/) - Scalable SQL database with the NOSQL goodies.
+  - [NoctHost Database Config Generator](https://nocthost.com/tools/database-config-generator) - Free browser-based configuration generator for tuning PostgreSQL, MariaDB, and MySQL instances by hardware profile and workload.
 - Key-Value
   - [Redis](https://redis.io/) - An open source, BSD licensed, advanced key-value cache and store.
   - [Riak](https://docs.riak.com/riak/kv/latest/) - A distributed database designed to deliver maximum data availability by distributing data across multiple servers.
