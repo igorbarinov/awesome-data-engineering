@@ -391,6 +391,7 @@
 - [Desbordante](https://github.com/desbordante/desbordante-core) - An open-source data profiler specifically focused on discovery and validation of complex patterns in data.
 - [dataprof](https://github.com/AndreaBozzo/dataprof) - Data profiling and quality gates for CSV, JSON, Parquet, DataFrames and Arrow tables, with a Rust core and a Python API.
 - [Dex](https://github.com/exmergo/dex) - Agent-native warehouse profiling, join verification, and schema-drift detection with dbt transformation workflows.
+- [WolfKatharsis](https://github.com/cristopv-dev/WolfKatharsis) - A local-first Python toolkit for profiling, cleaning, and auditing CSV/XLSX data, with multilingual schema inference and reproducible Python-script exports.
 
 
 ## Schema
