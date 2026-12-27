@@ -118,6 +118,7 @@
 - [koala-diff](https://github.com/godalida/koala-diff) - A high-performance Python library for comparing large datasets (CSV, Parquet) locally using Rust and Polars. It features zero-copy streaming to prevent OOM errors and generates interactive HTML data quality reports.
 - [FutureSearch SDK](https://github.com/futuresearch/futuresearch-python) - Python SDK that dispatches parallel web-research agents across
   table rows, synthesizing multi-agent findings into structured columns.
+- [dvn](https://github.com/mgao6767/dvn) - A command line tool for comparing dataset revisions by record key and tracking changes to rows and columns.
 
 ## Data Ingestion
 
