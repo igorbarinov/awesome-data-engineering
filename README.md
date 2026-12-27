@@ -292,6 +292,7 @@
 - [LunaPad](https://lunapad.dev/) - Open-source analytics notebook for reusable SQL workflows, interactive reports, and AI-assisted data exploration.
 - [FlexViz](https://github.com/flex-analytics/flexviz) - Open-source Python library for interactive cross-filter dashboards on large datasets. Zoom, pan, and selection are answered by lazy Polars aggregations on a stateless server instead of sending rows to the browser.
 - [GeoSQL](https://github.com/dekart-xyz/geosql) - Claude/Codex skill for cost-safe geospatial SQL on BigQuery and Snowflake.
+- [Alephgrid](https://github.com/alephgrid/alephgrid) - Open-source, self-hosted spreadsheet for tables with millions of rows, built on DuckDB. Reads CSV, Parquet, Arrow, JSON, XLSX, and Postgres, runs formulas over whole columns, and has an MCP server for AI agents.
 
 ## Workflow
 
