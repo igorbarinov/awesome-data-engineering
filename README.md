@@ -62,6 +62,7 @@
   - [FiloDB](https://github.com/filodb/FiloDB) - Distributed. Columnar. Versioned. Streaming. SQL.
   - [Vertica](https://www.vertica.com) - Distributed, MPP columnar database with extensive analytics SQL.
   - [ClickHouse](https://clickhouse.tech) - Distributed columnar DBMS for OLAP. SQL.
+  - [LynxDB](https://github.com/lynxbase/lynxdb) - Columnar log analytics database with SQL and PPL for local data and Parquet or Iceberg on S3.
 - Document
   - [MongoDB](https://www.mongodb.com) - An open-source, document database designed for ease of development and scaling.
     - [Percona Server for MongoDB](https://www.percona.com/software/mongo-database/percona-server-for-mongodb) - Percona Server for MongoDB® is a free, enhanced, fully compatible, open source, drop-in replacement for the MongoDB® Community Edition that includes enterprise-grade features and functionality.
