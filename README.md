@@ -396,6 +396,7 @@
 ## Schema
 
 - [SchemaCrawler](https://www.schemacrawler.com/) - Open-source and free relational database schema discovery and comprehension tool. Documents and diagrams relational database schemas from your Java programs, build tools and the command line. Find database design issues with lint, and write scripts against the database. Includes an MCP Server for use by AI agents.
+- [mysql-to-bigquery-schema](https://github.com/Quayen-Technologies/mysql-to-bigquery-schema) - CLI that converts MySQL CREATE TABLE statements into BigQuery DDL or a JSON schema for `bq mk`, with type mapping for unsigned BIGINT, wide DECIMALs, ENUM/SET and spatial types.
 
 
 ## Testing
