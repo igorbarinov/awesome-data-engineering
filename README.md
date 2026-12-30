@@ -116,6 +116,7 @@
 - [datacompy](https://github.com/capitalone/datacompy) - A Python library that facilitates the comparison of two DataFrames in Pandas, Polars, Spark and more. The library goes beyond basic equality checks by providing detailed insights into discrepancies at both row and column levels.
 - [dvt](https://github.com/GoogleCloudPlatform/professional-services-data-validator) - Data Validation Tool compares data from source and target tables to ensure that they match. It provides column validation, row validation, schema validation, custom query validation, and ad hoc SQL exploration.
 - [koala-diff](https://github.com/godalida/koala-diff) - A high-performance Python library for comparing large datasets (CSV, Parquet) locally using Rust and Polars. It features zero-copy streaming to prevent OOM errors and generates interactive HTML data quality reports.
+- [ZeroSQLite](https://github.com/Liebreich-Software/zerosqlite) - Zero-dependency pure-JS SQLite 3 binary page/B-tree reader (no WASM, no SQL engine) for unlimited-size read-only browsing, offline schema diff, and masked PII/secret SARIF 2.1.0 CI auditing (free core VS Code/Open VSX extension + CLI/GitHub Action; optional one-time Pro/Team/Org tiers).
 - [FutureSearch SDK](https://github.com/futuresearch/futuresearch-python) - Python SDK that dispatches parallel web-research agents across
   table rows, synthesizing multi-agent findings into structured columns.
 
