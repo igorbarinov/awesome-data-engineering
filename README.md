@@ -333,6 +333,7 @@
 - [Gravitino](https://github.com/apache/gravitino) - An open-source, unified metadata management for data lakes, data warehouses, and external catalogs.
 - [FlightPath Data](https://www.flightpathdata.com) - FlightPath is a gateway to a data lake's bronze layer, protecting it from invalid external data file feeds as a trusted publisher.
 - [rawquery](https://rawquery.dev) - Managed lakehouse platform on Apache Iceberg with DuckDB query compute, S3 storage, Postgres wire protocol, and SQL transforms.
+- [LakeOps](https://lakeops.dev) - Managed control plane for Apache Iceberg that monitors table health and runs compaction, snapshot expiry, manifest rewrites, and orphan file cleanup.
 
 ## ELK Elastic Logstash Kibana
 
