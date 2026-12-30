@@ -268,6 +268,7 @@
     - [Hivemall](https://github.com/apache/incubator-hivemall) - Scalable machine learning library for Hive/Hadoop.
     - [PyHive](https://github.com/dropbox/PyHive) - Python interface to Hive and Presto.
   - [Drill](https://drill.apache.org/) - Schema-free SQL Query Engine for Hadoop, NoSQL and Cloud Storage.
+  - [QueryFlux](https://github.com/lakeops-org/queryflux) - An open source SQL proxy that routes queries to Trino, DuckDB, StarRocks, Athena, ClickHouse and other engines from one endpoint, with SQL dialect translation.
 
 ## Charts and Dashboards
 
