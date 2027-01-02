@@ -396,6 +396,7 @@
 ## Schema
 
 - [SchemaCrawler](https://www.schemacrawler.com/) - Open-source and free relational database schema discovery and comprehension tool. Documents and diagrams relational database schemas from your Java programs, build tools and the command line. Find database design issues with lint, and write scripts against the database. Includes an MCP Server for use by AI agents.
+- [Schema Atlas](https://github.com/forrestsweet/schema-atlas) - Local-first browser tool that parses MySQL and PostgreSQL DDL, visualizes relationship diagrams, exports Mermaid ER, and compares schema versions.
 
 
 ## Testing
