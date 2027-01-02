@@ -374,6 +374,7 @@
 - [FirstData](https://github.com/MLT-OSS/FirstData) - The world's most comprehensive authoritative data source knowledge base. 160+ curated sources from governments, international organizations, and research institutions with MCP integration.
 - [Mindweave Synthetic Business Data](https://github.com/MindweaveTech/sme-sim-sample) - 42-table synthetic SME dataset with double-entry accounting, tax compliance (AU/US/UK), and temporal realism. CSV, SQL, Parquet, SQLite. Ideal for ETL pipeline testing.
 - [OpenChainBench](https://openchainbench.com) - Live dataset of crypto infrastructure benchmarks (RPC latency, oracle deviation, bridge fees, L1 finality, perp DEX metrics). Open methodology, CC BY 4.0, Zenodo DOI 10.5281/zenodo.20800312. [Source](https://github.com/ChainBench/OpenChainBench).
+- [Sumlator Open Web Datasets & DuckDB Cookbook](https://github.com/sumlator/sumlator-duckdb-cookbook) - 24 CC BY 4.0 Parquet and CSV web infrastructure datasets from Sumlator (sumlator.com) covering multi-source domain rankings, tech stacks, DNS/email/CA ecosystems, AI crawler policies, and live DuckDB `httpfs` SQL recipes.
 
 ## Monitoring
 
